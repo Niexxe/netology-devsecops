@@ -1,0 +1,5 @@
+work/
+backup/
+my_folder/
+*.swp
+.DS_Store
